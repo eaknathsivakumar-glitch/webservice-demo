@@ -1,14 +1,12 @@
 revolte:
   version: '1.0'
-  project: Testing2
+  project: Testing-2
   appName: test-app
   workflow:
     developerWorkflow:
       enabled: true
   env:
     qa:
-      codeReview: true
-      testSuite: true
       branch: main
       services:
         rid_1:
@@ -26,8 +24,6 @@ revolte:
             memory: 1
             storage: 30
     staging:
-      codeReview: true
-      testSuite: true
       branch: main
       services:
         rid_1:
@@ -45,8 +41,6 @@ revolte:
             memory: 1
             storage: 30
     production:
-      codeReview: true
-      testSuite: true
       branch: main
       services:
         rid_1:
@@ -76,8 +70,6 @@ revolte:
                 scaleDown:
                   stabilizationWindow: 300
     preview:
-      codeReview: true
-      testSuite: true
       services:
         rid_1:
           type: WEB_SERVICE
