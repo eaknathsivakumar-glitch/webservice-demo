@@ -1,14 +1,7 @@
 revolte:
   version: '1.0'
-  project: sample
-  appName: test1
-  config:
-    codeReview:
-      summarize: true
-      suggestFixes: true
-      commentStyle: Balanced
-    testSuite:
-      command: npm run test
+  project: Testing2
+  appName: test-app
   workflow:
     developerWorkflow:
       enabled: true
